@@ -26,12 +26,7 @@ This repository demonstrates the implementation of multiple neural network archi
 - Convolutional layers for feature extraction
 - Max pooling for dimensionality reduction
 - Fully connected layers for classification
-- File: `CNN.ipynb` (upcoming)
-
-### 3. Recurrent Neural Network (RNN)
-- LSTM/GRU-based sequential processing
-- Designed for temporal pattern recognition
-- File: `RNN.ipynb` (upcoming)
+- File: `CNN.ipynb` 
 
 ## Installation
 
